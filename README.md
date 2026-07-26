@@ -27,7 +27,7 @@ Transform raw CSV datasets into interactive dashboards, AI-generated insights, a
 
 ## Live Demo
 
-🚀 **Coming Soon**
+https://insightflow-copilot.streamlit.app/
 
 ---
 
@@ -110,11 +110,16 @@ InsightFlow-Copilot/
 
 ## Screenshots
 
+### Home Page
+
+![Home Page](assets/home.png)
+
 ---
 
 ### Dashboard Overview
 
-![Overview](assets/overview.png)
+![Overview](assets/overview1.png)
+![Overview](assets/overview2.png)
 
 ---
 
@@ -130,15 +135,16 @@ InsightFlow-Copilot/
 
 ---
 
-### Executive Reports
+### Ask AI
 
-![Reports](assets/reports.png)
+![Ask AI](assets/ask-ai.png)
 
 ---
 
 ### Generated PDF Report
 
-![PDF](assets/pdf-preview.png)
+![PDF Preview](assets/pdf-preview1.png)
+![PDF Preview](assets/pdf-preview2.png)
 
 ---
 
