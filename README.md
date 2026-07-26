@@ -75,7 +75,15 @@ Designed with a modular architecture using Streamlit and Groq LLMs, InsightFlow 
 InsightFlow-Copilot/
 │
 ├── assets/
-│   └── banner.png
+│   └──ai_summary.png
+│   └──ask-ai.png
+│   └──banner.png
+│   └──home.png
+│   └──overview1.png
+│   └──overview2.png
+│   └──pdf-preview1.png
+│   └──pdf-preview2.png
+│   └──visualizations.png
 │
 ├── components/
 │   ├── ai_summary.py
@@ -94,10 +102,8 @@ InsightFlow-Copilot/
 │   ├── dataset_analyzer.py
 │   └── pdf_generator.py
 │
-├── data/
-├── database/
 ├── docs/
-├── reports/
+│   ├── project_plan.md
 │
 ├── app.py
 ├── requirements.txt
@@ -153,7 +159,7 @@ InsightFlow-Copilot/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/InsightFlow-Copilot.git
+git clone https://github.com/aashna1/InsightFlow-Copilot.git
 ```
 
 Navigate to the project directory:
