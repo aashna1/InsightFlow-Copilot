@@ -1,0 +1,36 @@
+/* Main App */
+.stApp {
+    background-color: #F8FAFC;
+}
+
+/* Metric Cards */
+[data-testid="metric-container"]{
+    background-color: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0px 3px 15px rgba(0,0,0,0.08);
+    border:1px solid #ECECEC;
+}
+
+/* Tabs */
+.stTabs [role="tab"]{
+    font-size:16px;
+    font-weight:600;
+    padding:15px 25px;
+}
+
+.stTabs [aria-selected="true"]{
+    color:#2563EB;
+}
+
+/* Buttons */
+.stButton>button{
+    border-radius:12px;
+    height:48px;
+    font-weight:bold;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"]{
+    border-radius:15px;
+}
